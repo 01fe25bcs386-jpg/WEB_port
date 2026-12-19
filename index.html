@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student portfolio of Ankit Kumar, a second-year Computer Science and Engineering student at KLE Technological University." />
+  <title>Ankit Kumar — Computer Science Student Portfolio</title>
+
+  <!-- Clean sans-serif font with reliable system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-label">ANKIT KUMAR · PORTFOLIO</a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#learning">Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (mirrors screenshot palette & hierarchy) -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" id="hero-eyebrow">ANKIT KUMAR · PORTFOLIO</p>
+          <h1 class="hero-title" id="hero-greeting">Hello, I'm Ankit.</h1>
+          <p class="hero-role" id="hero-role">Computer Science Student</p>
+          <p class="hero-tagline" id="hero-tagline">Building projects, solving problems and exploring technology.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-primary-cta" href="#projects">Explore My Work</a>
+            <a class="btn btn-secondary" id="hero-secondary-cta" href="#about">About Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Student quick overview">
+          <div class="palette-bar" aria-hidden="true">
+            <span class="swatch swatch-dark"></span>
+            <span class="swatch swatch-steel"></span>
+            <span class="swatch swatch-light"></span>
+            <span class="swatch swatch-white"></span>
+          </div>
+          <div class="hero-summary-body">
+            <p class="summary-kicker">Student details</p>
+            <dl class="quick-facts" id="hero-quick-facts"></dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me & Academic Information -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="about-eyebrow">About Me</p>
+          <h2 class="section-title" id="about-heading">A curious student learning by building.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-narrative" id="about-paragraphs"></article>
+
+          <!-- Selected Information Card: #AFDDE5 -->
+          <aside class="card card-accent-info academic-card" aria-labelledby="academic-title">
+            <div class="card-head-row">
+              <div>
+                <h3 class="card-title" id="academic-title">Academic Information</h3>
+                <p class="card-subtitle" id="academic-subtitle">Consistent student profile details</p>
+              </div>
+              <span class="info-pill">Profile</span>
+            </div>
+            <dl class="detail-list" id="academic-details"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Interests -->
+    <section class="section section-tinted" id="interests">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="interests-eyebrow">Technical Interests</p>
+          <h2 class="section-title" id="interests-heading">Areas I enjoy exploring.</h2>
+          <p class="section-subtitle" id="interests-subtitle"></p>
+        </div>
+
+        <div class="cards-grid cards-grid-3" id="interests-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills & Technologies -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="skills-eyebrow">Skills &amp; Technologies</p>
+          <h2 class="section-title" id="skills-heading">What I am learning and using.</h2>
+          <p class="section-subtitle" id="skills-subtitle"></p>
+        </div>
+
+        <div class="cards-grid cards-grid-3" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Current Project: CampusCare -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="projects-eyebrow">Current Project</p>
+          <h2 class="section-title" id="projects-heading">Featured Work</h2>
+          <p class="section-subtitle" id="projects-subtitle"></p>
+        </div>
+
+        <div class="project-layout">
+          <article class="card project-main-card">
+            <span class="status-badge" id="project-badge">In Development</span>
+            <h3 class="project-title" id="project-title">CampusCare</h3>
+            <p class="project-tagline" id="project-tagline">Smart Campus Issue Tracker</p>
+            <p class="project-summary" id="project-summary"></p>
+
+            <div class="project-two-col">
+              <div>
+                <h4 class="mini-heading">The Problem</h4>
+                <p class="body-muted" id="project-problem"></p>
+              </div>
+              <div>
+                <h4 class="mini-heading">My Approach</h4>
+                <p class="body-muted" id="project-approach"></p>
+              </div>
+            </div>
+
+            <div class="project-block">
+              <h4 class="mini-heading">Planned &amp; Current Features</h4>
+              <ul class="feature-list" id="project-features"></ul>
+            </div>
+
+            <div class="project-block">
+              <h4 class="mini-heading">Focus Areas</h4>
+              <div class="tag-row" id="project-focus-areas"></div>
+            </div>
+
+            <div class="project-actions" id="project-links"></div>
+          </article>
+
+          <!-- Selected Information Card: #AFDDE5 -->
+          <aside class="card card-accent-info project-info-card" aria-labelledby="project-info-title">
+            <h3 class="card-title" id="project-info-title">Project Snapshot</h3>
+            <dl class="detail-list" id="project-info-rows"></dl>
+            <p class="info-note" id="project-info-note"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning and Career Interests -->
+    <section class="section" id="learning">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="learning-eyebrow">Learning &amp; Career Interests</p>
+          <h2 class="section-title" id="learning-heading">Where I am headed next.</h2>
+          <p class="section-subtitle" id="learning-subtitle"></p>
+        </div>
+
+        <div class="cards-grid cards-grid-3" id="learning-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="contact-copy">
+            <p class="section-eyebrow" id="contact-eyebrow">Contact</p>
+            <h2 class="section-title" id="contact-heading">Connect with me.</h2>
+            <p class="section-subtitle" id="contact-subtitle"></p>
+            <p class="contact-hint" id="contact-note"></p>
+          </div>
+
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand" id="footer-brand">Ankit Kumar</p>
+        <p class="footer-meta" id="footer-meta">01FE25BCS386 · Roll No. 631 · Division F · CSE</p>
+        <p class="footer-note" id="footer-note"></p>
+      </div>
+
+      <div class="footer-actions">
+        <button class="btn-link" id="open-editor-btn" type="button">Edit Content</button>
+        <a class="btn-link" href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle In-Browser Editor Drawer (optional helper for easy editing) -->
+  <div class="editor-backdrop" id="editor-backdrop" hidden></div>
+  <aside class="editor-drawer" id="editor-drawer" role="dialog" aria-modal="true" aria-labelledby="editor-title" hidden>
+    <div class="editor-header">
+      <div>
+        <h2 id="editor-title">Edit Portfolio Content</h2>
+        <p>Changes preview live in your browser. Export to save into <code>data/profile.js</code>.</p>
+      </div>
+      <button class="editor-close" id="close-editor-btn" type="button" aria-label="Close editor">&times;</button>
+    </div>
+
+    <form class="editor-form" id="editor-form">
+      <fieldset class="editor-group">
+        <legend>Hero &amp; Introduction</legend>
+        <label>
+          Greeting
+          <input type="text" name="hero.greeting" />
+        </label>
+        <label>
+          Role / Subheading
+          <input type="text" name="hero.role" />
+        </label>
+        <label>
+          Tagline
+          <textarea name="hero.tagline" rows="2"></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset class="editor-group">
+        <legend>About Me</legend>
+        <label>
+          Section Heading
+          <input type="text" name="about.heading" />
+        </label>
+        <label>
+          Paragraph 1
+          <textarea name="about.p1" rows="3"></textarea>
+        </label>
+        <label>
+          Paragraph 2
+          <textarea name="about.p2" rows="3"></textarea>
+        </label>
+        <label>
+          Paragraph 3
+          <textarea name="about.p3" rows="3"></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset class="editor-group">
+        <legend>Skills (comma-separated)</legend>
+        <label>
+          Programming Skills
+          <textarea name="skills.programming" rows="2"></textarea>
+        </label>
+        <label>
+          Web Development Skills
+          <textarea name="skills.web" rows="2"></textarea>
+        </label>
+        <label>
+          Tools &amp; Technologies
+          <textarea name="skills.tools" rows="2"></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset class="editor-group">
+        <legend>Current Project: CampusCare</legend>
+        <label>
+          Project Summary
+          <textarea name="project.summary" rows="3"></textarea>
+        </label>
+        <label>
+          GitHub Repository URL
+          <input type="url" name="project.repoUrl" placeholder="https://github.com/..." />
+        </label>
+        <label>
+          Live Demo URL
+          <input type="url" name="project.demoUrl" placeholder="https://..." />
+        </label>
+      </fieldset>
+
+      <fieldset class="editor-group">
+        <legend>Contact Links (leave blank if not ready)</legend>
+        <label>
+          Email Address
+          <input type="email" name="contact.email" placeholder="you@example.com" />
+        </label>
+        <label>
+          GitHub Profile URL
+          <input type="url" name="contact.github" placeholder="https://github.com/..." />
+        </label>
+      </fieldset>
+
+      <p class="editor-status" id="editor-status" role="status" aria-live="polite"></p>
+
+      <div class="editor-actions">
+        <button type="submit" class="btn btn-primary btn-sm">Apply Preview</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="export-config-btn">Download profile.js</button>
+        <button type="button" class="btn-text-danger" id="reset-config-btn">Reset to File</button>
+      </div>
+    </form>
+  </aside>
+
+  <script src="data/profile.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
